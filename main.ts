@@ -19,7 +19,7 @@ import { dirname } from "node:path";
 // on the judge's own order: one vivid, specific picture, no filler, and
 // a tired judge gets it instantly.
 const LINE =
-  "Wake at 4 a.m. on Mount Bromo, watch the sun climb out of a sea of clouds, then eat mie goreng at a warung while the volcano steams below you.";
+  "Wake at 4 a.m. on Mount Bromo, watch the sun burn through a sea of clouds, then eat mie goreng at a warung while the volcano steams below you — and your flight home can wait.";
 
 const MAX_CHARS = 280;
 
